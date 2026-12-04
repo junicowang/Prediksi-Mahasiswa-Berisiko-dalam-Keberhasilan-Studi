@@ -92,20 +92,15 @@ Pipeline standar machine learning dengan prinsip **cek dulu, perbaiki seperlunya
 ```
 .
 ├── README.md
-├── prediksi_mahasiswa_berisiko.ipynb    # Notebook utama
-├── data/
-│   ├── train.csv                        # Data latih (perlu diunduh dari Kaggle)
-│   ├── test.csv                         # Data uji (perlu diunduh dari Kaggle)
-│   └── sample_submission.csv            # Format output
-└── output/
-    ├── prediksi_test.csv                # Prediksi threshold 0,385
-    └── prediksi_test_050.csv            # Prediksi threshold 0,5 (cadangan)
+├── Code.ipynb    # Notebook utama
+├── train.csv
+└── test.csv
 ```
 
 ## Cara Menjalankan
 
 1. Clone repo ini.
-2. Unduh dataset dari [link Kaggle](https://www.kaggle.com/competitions/data-science-club-olympiads-competition/data), taruh di folder `data/`.
+2. Unduh dataset dari [link Kaggle](https://www.kaggle.com/competitions/data-science-club-olympiads-competition/data).
 3. Install dependencies:
    ```bash
    pip install numpy pandas matplotlib seaborn scikit-learn lightgbm
